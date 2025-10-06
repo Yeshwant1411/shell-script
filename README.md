@@ -1,2 +1,2 @@
 # shell-script
-SHELL SCRIPT.
+Shell script is for reference
